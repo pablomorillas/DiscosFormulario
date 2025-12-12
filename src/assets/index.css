@@ -1,0 +1,87 @@
+/* Contenedor general */
+.form-container {
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    font-family: "Segoe UI", sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* espacio entre inputs y errores */
+}
+
+/* LABELS */
+.form-container label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+    color: #444;
+}
+
+/* INPUTS Y SELECT */
+.form-container input[type="text"],
+.form-container input[type="number"],
+.form-container select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #bbb;
+    font-size: 15px;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+/* Foco */
+.form-container input:focus,
+.form-container select:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 3px #4a90e2;
+}
+
+/* CHECKBOX */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+/* ERROR DE CADA CAMPO */
+.error-message {
+    font-size: 0.85rem;
+    color: #d60000;
+    margin-top: 4px;
+    display: block; /* ocupa su propia línea */
+    line-height: 1.2;
+    opacity: 0;
+    animation: fadeIn 0.2s forwards;
+}
+
+/* Animación de aparición */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+/* BOTÓN */
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.form-container button:hover {
+    background: #3a78c2;
+}
+
+.form-container button:active {
+    background: #3369a8;
+}
